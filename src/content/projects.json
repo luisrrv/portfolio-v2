@@ -1,6 +1,19 @@
 {
   "featured": [
     {
+      "title": "Warikan",
+      "description": "After a 飲み会, everyone should know who pays whom without installing an app or signing up. A Rails 8 app: share a link, add who paid, and everyone settles through one 幹事. Live updates, optional accounts, a daily cleanup job, and every design decision recorded as an ADR.",
+      "image": "/images/warikan-v2.webp",
+      "tags": [
+        "Ruby on Rails 8",
+        "Hotwire",
+        "SQLite",
+        "Kamal"
+      ],
+      "liveUrl": "https://warikan.lrod.dev",
+      "sourceUrl": "https://github.com/luisrrv/okanjo"
+    },
+    {
       "title": "Component Playground",
       "description": "Page builders and plugin systems let users customize the UI with their own code, and have to run it without putting the rest of the app at risk. I built this to show how: a sandboxed React playground with theming, slots and AI edits, and over a dozen failure cases you can trigger.",
       "image": "/images/component-playground.webp",
@@ -39,21 +52,15 @@
       ],
       "liveUrl": "https://footypulse.netlify.app",
       "sourceUrl": "https://github.com/luisrrv/footy-pulse"
-    },
-    {
-      "title": "Warikan",
-      "description": "Built to split the bill quickly at hangouts with friends, sharing the result straight into the LINE group chat. No backend, ~35KB.",
-      "image": "/images/warikan.webp",
-      "tags": [
-        "TypeScript",
-        "Vite",
-        "LINE LIFF"
-      ],
-      "liveUrl": "https://warikan-jp.netlify.app",
-      "sourceUrl": "https://github.com/luisrrv/warikan"
     }
   ],
   "other": [
+    {
+      "title": "Warikan for LINE",
+      "stack": "TypeScript · Vite · LINE LIFF",
+      "liveUrl": "https://warikan-jp.netlify.app",
+      "sourceUrl": "https://github.com/luisrrv/warikan"
+    },
     {
       "title": "OP Chapter Bot",
       "stack": "Node.js · Discord · Slack · Supabase · GitHub Actions",
