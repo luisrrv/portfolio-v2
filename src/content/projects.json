@@ -2,13 +2,13 @@
   "featured": [
     {
       "title": "Warikan",
-      "description": "After a 飲み会, everyone should know who pays whom without installing an app or signing up. A Rails 8 app: share a link, add who paid, and everyone settles through one 幹事. Live updates, optional accounts, a daily cleanup job, and every design decision recorded as an ADR.",
+      "description": "After a 飲み会, everyone should know who pays whom, without installing anything. One Rails 8 app on the web and inside LINE: share a link, add who paid, and everyone settles through one 幹事. The LINE app runs on its JSON API with LINE Login, and every design decision is recorded as an ADR.",
       "image": "/images/warikan-v2.webp",
       "tags": [
         "Ruby on Rails 8",
         "Hotwire",
-        "SQLite",
-        "Kamal"
+        "JSON API",
+        "LINE LIFF"
       ],
       "liveUrl": "https://warikan.lrod.dev",
       "sourceUrl": "https://github.com/luisrrv/okanjo"
@@ -55,12 +55,6 @@
     }
   ],
   "other": [
-    {
-      "title": "Warikan for LINE",
-      "stack": "TypeScript · Vite · LINE LIFF",
-      "liveUrl": "https://warikan-jp.netlify.app",
-      "sourceUrl": "https://github.com/luisrrv/warikan"
-    },
     {
       "title": "OP Chapter Bot",
       "stack": "Node.js · Discord · Slack · Supabase · GitHub Actions",
