@@ -115,6 +115,7 @@ h2::before { content: "## "; color: var(--accent); }
 .h2-meta { color: var(--fg-dim); letter-spacing: .04em; }
 
 .dim { color: var(--fg-dim); }
+.nowrap { display: inline-block; white-space: nowrap; }
 
 .links {
   display: flex;
