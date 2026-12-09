@@ -39,22 +39,15 @@
       ],
       "liveUrl": "https://anon2me.netlify.app",
       "sourceUrl": "https://github.com/luisrrv/chat2me"
-    },
-    {
-      "title": "FootyPulse",
-      "description": "As a football fan, I wanted a daily digest to compare my favorite players. Stats are pulled and delivered to Discord by a scheduled GitHub Actions job.",
-      "image": "/images/footypulse.webp",
-      "tags": [
-        "Next.js",
-        "Supabase",
-        "Discord API",
-        "GitHub Actions"
-      ],
-      "liveUrl": "https://footypulse.netlify.app",
-      "sourceUrl": "https://github.com/luisrrv/footy-pulse"
     }
   ],
   "other": [
+    {
+      "title": "FootyPulse",
+      "stack": "Next.js · Supabase · Discord · GitHub Actions",
+      "liveUrl": "https://footypulse.netlify.app",
+      "sourceUrl": "https://github.com/luisrrv/footy-pulse"
+    },
     {
       "title": "OP Chapter Bot",
       "stack": "Node.js · Discord · Slack · Supabase · GitHub Actions",
